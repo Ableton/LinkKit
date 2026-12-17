@@ -11,7 +11,7 @@ jobs:
     runs-on: macos-26
 
     env:
-      LINK_HASH: 8f9252413a71008ed3aa3ecb466be2ae492e3352
+      LINK_HASH: fd3cc12552995f16dd91109b4122fd02d8594f9f
     steps:
       - name: Checkout Link
         uses: actions/checkout@v4
